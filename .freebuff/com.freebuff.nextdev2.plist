@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.freebuff.nextdev2</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/dipadevice/Documents/Claude_Code/new-resources-component/.freebuff/start-server.sh</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/dipadevice/Documents/Claude_Code/new-resources-component</string>
+    <key>StandardOutPath</key>
+    <string>/Users/dipadevice/Documents/Claude_Code/new-resources-component/.freebuff/preview-57881e1d-a61e-4b41-8776-3f67069fc70c.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/dipadevice/Documents/Claude_Code/new-resources-component/.freebuff/preview-57881e1d-a61e-4b41-8776-3f67069fc70c.log</string>
+</dict>
+</plist>
